@@ -1,0 +1,21 @@
+{
+  "version": "1.2.6",
+  "minWgtVersion": "1.1.0",
+  "publishedAt": "2026-12-16T10:24:13.354Z",
+  "notes": "Khắc phục lỗi dừng phát sau ~60 giây ở chế độ Chỉ nghe nhạc (Tiết kiệm) bằng luồng HLS Audio-Only và tự động chuyển dự phòng DASH sang HLS giữ nguyên vị trí phát.",
+  "files": {
+    "appJs": "https://raw.githubusercontent.com/VanNha586/WENYA-TUBE-OTA/main/dist/app.js",
+    "appCss": "https://raw.githubusercontent.com/VanNha586/WENYA-TUBE-OTA/main/dist/app.css",
+    "workerJs": "https://raw.githubusercontent.com/VanNha586/WENYA-TUBE-OTA/main/dist/decipher-worker.js"
+  },
+  "sha256": {
+    "appJs": "8cdead0fe6b04ad1c3438ac066a0b66d72706a5ed31720bdc3fe126666fe50b9",
+    "appCss": "967c66d1193c3e668366edb0b65090657093012fe1aa0d8c634c142e6ecba5c5",
+    "workerJs": "abf2a10e8c55630b8e59d057bbf4bf9142d91098aab01bea9f6dd4a692e287fe"
+  },
+  "sizes": {
+    "appJs": 1350887,
+    "appCss": 47020,
+    "workerJs": 167595
+  }
+}
